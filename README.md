@@ -1,4 +1,4 @@
-<!-- Visual assets: /assets (dark + light SVG pairs). Stats refreshed automatically on Dec 3, 2026. -->
+<!-- Visual assets: /assets (dark + light SVG pairs). Stats refreshed automatically on Dec 4, 2026. -->
 
 <p align="center">
 <a href="https://iam.arroz.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/banner-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/banner-dark.svg" width="1000" alt="Brayan Roberto Ccarita Cruz (hallzyx) · &lt;arroz/&gt;. Software Engineering student in Lima, Peru. AI Agents · Full-stack · Cloud · Web3. Portfolio: iam.arroz.dev"></picture></a>
@@ -12,8 +12,8 @@
 ## GitHub at a glance
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-dark.svg" width="384" alt="GitHub at a glance: 126 public repositories (per GitHub API), 5 hackathon awards (per portfolio), 40 repos with TypeScript as main language out of 107 owned, latest public push Dec 3, 2026."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-dark.svg" width="384" alt="Recent activity: Dec 3, 2026, genomap: JavaScript project. Dec 2, 2026, alpacto: winner at Ethereum Lima. Nov 29, 2026, awanta: TypeScript project. Nov 27, 2026, arroz_img: Public repository."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-dark.svg" width="384" alt="GitHub at a glance: 127 public repositories (per GitHub API), 5 hackathon awards (per portfolio), 40 repos with TypeScript as main language out of 108 owned, latest public push Dec 4, 2026."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-dark.svg" width="384" alt="Recent activity: Dec 4, 2026, genomap: JavaScript project. Dec 3, 2026, audithor: HTML project. Dec 2, 2026, alpacto: winner at Ethereum Lima. Nov 29, 2026, awanta: TypeScript project."></picture>
 </p>
 
 > 100+ public repositories: hackathon projects, challenges and experiments. These are the ones that best show how I build end to end.
@@ -49,17 +49,17 @@
 ## Languages & stack
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/languages-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/languages-dark.svg" width="384" alt="Languages across all owned repositories, by code size (forks excluded): TypeScript 42.5%, C# 15.4%, Jupyter Notebook 7.9%, CSS 6.8%, JavaScript 6.7%, Other 20.6%."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/languages-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/languages-dark.svg" width="384" alt="Languages across all owned repositories, by code size (forks excluded): TypeScript 41.5%, C# 15.1%, Jupyter Notebook 7.7%, JavaScript 7.3%, CSS 7.3%, Other 21.2%."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stack-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stack-dark.svg" width="384" alt="Tech stack used in the featured projects. AI agents: Coinbase AgentKit, MCP, x402. Full-stack: TypeScript, React, Next.js, Convex, Clerk, Python. Web3: Solidity, Rust, Arbitrum Stylus, Hardhat, wagmi, Base, Hedera. Data, infra and APIs: PostgreSQL, Docker, PayPal API."></picture>
 </p>
 
 <details>
 <summary>Recent activity as text</summary>
 
-- **Dec 3, 2026** · [genomap](https://github.com/hallzyx/genomap): JavaScript project
+- **Dec 4, 2026** · [genomap](https://github.com/hallzyx/genomap): JavaScript project
+- **Dec 3, 2026** · [audithor](https://github.com/hallzyx/audithor): HTML project
 - **Dec 2, 2026** · [alpacto](https://github.com/hallzyx/alpacto): winner at Ethereum Lima
 - **Nov 29, 2026** · [awanta](https://github.com/hallzyx/awanta): TypeScript project
-- **Nov 27, 2026** · [arroz\_img](https://github.com/hallzyx/arroz_img): Public repository
 
 </details>
 
@@ -70,5 +70,5 @@
 <p align="center">
 More about me and my projects at <a href="https://iam.arroz.dev/"><b>iam.arroz.dev</b></a> · <a href="https://github.com/hallzyx">github.com/hallzyx</a>
 <br>
-<sub>Stats refreshed automatically on Dec 3, 2026 · Languages measured over all owned repositories</sub>
+<sub>Stats refreshed automatically on Dec 4, 2026 · Languages measured over all owned repositories</sub>
 </p>
