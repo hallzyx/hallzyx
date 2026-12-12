@@ -1,4 +1,4 @@
-<!-- Visual assets: /assets (dark + light SVG pairs). Stats refreshed automatically on Dec 10, 2026. -->
+<!-- Visual assets: /assets (dark + light SVG pairs). Stats refreshed automatically on Dec 12, 2026. -->
 
 <p align="center">
 <a href="https://iam.arroz.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/banner-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/banner-dark.svg" width="1000" alt="Brayan Roberto Ccarita Cruz (hallzyx) · &lt;arroz/&gt;. Software Engineering student in Lima, Peru. AI Agents · Full-stack · Cloud · Web3. Portfolio: iam.arroz.dev"></picture></a>
@@ -12,8 +12,8 @@
 ## GitHub at a glance
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-dark.svg" width="384" alt="GitHub at a glance: 129 public repositories (per GitHub API), 5 hackathon awards (per portfolio), 41 repos with TypeScript as main language out of 110 owned, latest public push Dec 9, 2026."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-dark.svg" width="384" alt="Recent activity: Dec 9, 2026, climanchu: Python project. Dec 7, 2026, phares-tryshoot: Solidity project. Dec 6, 2026, audithor: TypeScript project. Dec 5, 2026, genomap: Prueba verificable de los eventos a…."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-dark.svg" width="384" alt="GitHub at a glance: 130 public repositories (per GitHub API), 5 hackathon awards (per portfolio), 41 repos with TypeScript as main language out of 111 owned, latest public push Dec 11, 2026."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-dark.svg" width="384" alt="Recent activity: Dec 11, 2026, ofelta: Public repository. Dec 9, 2026, climanchu: Python project. Dec 7, 2026, phares-tryshoot: Solidity project. Dec 6, 2026, audithor: TypeScript project."></picture>
 </p>
 
 > 100+ public repositories: hackathon projects, challenges and experiments. These are the ones that best show how I build end to end.
@@ -56,10 +56,10 @@
 <details>
 <summary>Recent activity as text</summary>
 
+- **Dec 11, 2026** · [ofelta](https://github.com/hallzyx/ofelta): Public repository
 - **Dec 9, 2026** · [climanchu](https://github.com/hallzyx/climanchu): Python project
 - **Dec 7, 2026** · [phares-tryshoot](https://github.com/hallzyx/phares-tryshoot): Solidity project
 - **Dec 6, 2026** · [audithor](https://github.com/hallzyx/audithor): TypeScript project
-- **Dec 5, 2026** · [genomap](https://github.com/hallzyx/genomap): Prueba verificable de los eventos a…
 
 </details>
 
@@ -70,5 +70,5 @@
 <p align="center">
 More about me and my projects at <a href="https://iam.arroz.dev/"><b>iam.arroz.dev</b></a> · <a href="https://github.com/hallzyx">github.com/hallzyx</a>
 <br>
-<sub>Stats refreshed automatically on Dec 10, 2026 · Languages measured over all owned repositories</sub>
+<sub>Stats refreshed automatically on Dec 12, 2026 · Languages measured over all owned repositories</sub>
 </p>
