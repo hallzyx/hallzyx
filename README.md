@@ -1,4 +1,4 @@
-<!-- Visual assets: /assets (dark + light SVG pairs). Stats refreshed automatically on Dec 31, 2026. -->
+<!-- Visual assets: /assets (dark + light SVG pairs). Stats refreshed automatically on Jan 1, 2027. -->
 
 <p align="center">
 <a href="https://iam.arroz.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/banner-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/banner-dark.svg" width="1000" alt="Brayan Roberto Ccarita Cruz (hallzyx) · &lt;arroz/&gt;. Software Engineering student in Lima, Peru. AI Agents · Full-stack · Cloud · Web3. Portfolio: iam.arroz.dev"></picture></a>
@@ -12,8 +12,8 @@
 ## GitHub at a glance
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-dark.svg" width="384" alt="GitHub at a glance: 145 public repositories (per GitHub API), 5 hackathon awards (per portfolio), 45 repos with TypeScript as main language out of 121 owned, latest public push Dec 31, 2026."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-dark.svg" width="384" alt="Recent activity: Dec 31, 2026, braulio: TypeScript project. Dec 31, 2026, arroztex: Go project. Dec 30, 2026, spring-toon: Public repository. Dec 30, 2026, ofelta-orbit: TypeScript project."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stats-dark.svg" width="384" alt="GitHub at a glance: 146 public repositories (per GitHub API), 5 hackathon awards (per portfolio), 45 repos with TypeScript as main language out of 122 owned, latest public push Jan 1, 2027."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/activity-dark.svg" width="384" alt="Recent activity: Jan 1, 2027, dramai: JavaScript project. Dec 31, 2026, braulio: TypeScript project. Dec 31, 2026, arroztex: Go project. Dec 30, 2026, spring-toon: Public repository."></picture>
 </p>
 
 > 100+ public repositories: hackathon projects, challenges and experiments. These are the ones that best show how I build end to end.
@@ -49,17 +49,17 @@
 ## Languages & stack
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/languages-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/languages-dark.svg" width="384" alt="Languages across all owned repositories, by code size (forks excluded): TypeScript 40.5%, C# 13.3%, JavaScript 8.2%, CSS 7.9%, Jupyter Notebook 6.9%, Other 23.2%."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/languages-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/languages-dark.svg" width="384" alt="Languages across all owned repositories, by code size (forks excluded): TypeScript 40.3%, C# 13.2%, JavaScript 8.5%, CSS 7.8%, Jupyter Notebook 6.9%, Other 23.3%."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stack-light.svg"><img src="https://raw.githubusercontent.com/hallzyx/hallzyx/main/assets/stack-dark.svg" width="384" alt="Tech stack used in the featured projects. AI agents: Coinbase AgentKit, MCP, x402. Full-stack: TypeScript, React, Next.js, Convex, Clerk, Python. Web3: Solidity, Rust, Arbitrum Stylus, Hardhat, wagmi, Base, Hedera. Data, infra and APIs: PostgreSQL, Docker, PayPal API."></picture>
 </p>
 
 <details>
 <summary>Recent activity as text</summary>
 
+- **Jan 1, 2027** · [dramai](https://github.com/hallzyx/dramai): JavaScript project
 - **Dec 31, 2026** · [braulio](https://github.com/hallzyx/braulio): TypeScript project
 - **Dec 31, 2026** · [arroztex](https://github.com/hallzyx/arroztex): Go project
 - **Dec 30, 2026** · [spring-toon](https://github.com/hallzyx/spring-toon): Public repository
-- **Dec 30, 2026** · [ofelta-orbit](https://github.com/hallzyx/ofelta-orbit): TypeScript project
 
 </details>
 
@@ -70,5 +70,5 @@
 <p align="center">
 More about me and my projects at <a href="https://iam.arroz.dev/"><b>iam.arroz.dev</b></a> · <a href="https://github.com/hallzyx">github.com/hallzyx</a>
 <br>
-<sub>Stats refreshed automatically on Dec 31, 2026 · Languages measured over all owned repositories</sub>
+<sub>Stats refreshed automatically on Jan 1, 2027 · Languages measured over all owned repositories</sub>
 </p>
